@@ -1,0 +1,350 @@
+
+/* =====================================================
+   FOCUSLY AI - ROYAL BURGUNDY DESIGN SYSTEM
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+    --burgundy-deep: #160910;
+    --burgundy: #351321;
+    --burgundy-light: #582238;
+    --rose-gold: #D6A58F;
+    --rose-light: #F0D4C8;
+    --rose-dark: #A96E69;
+    --cream: #FFF4EE;
+    --muted: #C7AEB4;
+    --glass: rgba(255, 239, 235, 0.055);
+    --glass-border: rgba(226, 177, 163, 0.20);
+}
+
+/* Main application */
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 10% 10%, rgba(125, 43, 76, 0.30), transparent 38%),
+        radial-gradient(ellipse at 90% 85%, rgba(177, 111, 105, 0.15), transparent 35%),
+        linear-gradient(135deg, #160910 0%, #29101D 48%, #190B13 100%);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Main content */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2.2rem;
+    padding-bottom: 3rem;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: var(--rose-light) !important;
+    font-family: 'Playfair Display', Georgia, serif !important;
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3rem) !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-size: 1.8rem !important;
+}
+
+h3 {
+    font-size: 1.3rem !important;
+}
+
+p, label, li, span {
+    color: var(--cream);
+}
+
+.section-heading {
+    padding: 12px 0 26px;
+    animation: fadeSlide 0.7s ease both;
+}
+
+.section-heading h1 {
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.section-eyebrow {
+    color: var(--rose-gold);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"] {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(52, 18, 35, 0.98),
+            rgba(24, 9, 17, 0.99)
+        );
+    border-right: 1px solid var(--glass-border);
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 2rem;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: var(--glass-border);
+}
+
+/* Sidebar navigation */
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    padding: 9px 12px;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background: rgba(214, 165, 143, 0.13);
+}
+
+/* Cards and metric containers */
+
+div[data-testid="stMetric"],
+div[data-testid="metric-container"] {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: 17px;
+    padding: 17px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.13);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-4px);
+    border-color: rgba(214, 165, 143, 0.55);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: var(--rose-light) !important;
+    font-weight: 800;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    background: linear-gradient(
+        120deg,
+        #A96E69,
+        #D6A58F,
+        #B77C78
+    );
+    color: #241019 !important;
+    border: 1px solid rgba(255, 224, 211, 0.35);
+    border-radius: 11px;
+    font-weight: 800;
+    min-height: 43px;
+    transition: all 0.25s ease;
+    box-shadow: 0 5px 18px rgba(169, 110, 105, 0.17);
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+.stFormSubmitButton > button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.10);
+    box-shadow: 0 9px 25px rgba(214, 165, 143, 0.25);
+}
+
+/* Inputs */
+
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input,
+.stDateInput input {
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: var(--cream) !important;
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 10px !important;
+}
+
+.stSelectbox [data-baseweb="select"] > div,
+.stMultiSelect [data-baseweb="select"] > div {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: var(--glass-border);
+    border-radius: 10px;
+    color: var(--cream);
+}
+
+/* Tabs */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.035);
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 9px;
+    color: var(--muted);
+}
+
+.stTabs [aria-selected="true"] {
+    background: rgba(214, 165, 143, 0.15);
+    color: var(--rose-light);
+}
+
+/* Progress bars */
+
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #A96E69, #E5BBA6);
+    border-radius: 20px;
+}
+
+.stProgress > div > div {
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: 20px;
+}
+
+/* Dataframes */
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid var(--glass-border);
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+/* Expanders */
+
+.streamlit-expanderHeader {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+}
+
+/* Alerts */
+
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+}
+
+/* Dividers */
+
+hr {
+    border-color: rgba(214, 165, 143, 0.17) !important;
+}
+
+/* Custom brand */
+
+.focusly-brand {
+    text-align: center;
+    padding: 22px 10px;
+}
+
+.focusly-brand h1 {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 2.1rem !important;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #F3D6C9, #D6A58F, #FFF0E8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.focusly-brand p {
+    font-size: 0.65rem;
+    letter-spacing: 4px;
+    color: var(--rose-gold);
+}
+
+/* Login panel */
+
+.login-panel {
+    max-width: 520px;
+    margin: 35px auto;
+    padding: 35px;
+    background: rgba(255, 239, 235, 0.055);
+    border: 1px solid var(--glass-border);
+    border-radius: 22px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+}
+
+/* Floating decoration */
+
+.floating {
+    animation: floating 5s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateX(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Smooth page transitions */
+
+section.main > div {
+    animation: fadeSlide 0.45s ease both;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 2rem !important;
+    }
+
+    .login-panel {
+        padding: 20px;
+        margin: 12px auto;
+    }
+}
+
+/* Hide Streamlit default branding */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
